@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DryrunVR — SOPs to VR Safety Drills</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="logo">DryrunVR</div><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Factory VR trainer • public build plan</p>
+        <h1>Turn safety SOPs into reviewed VR drills before the next shift.</h1>
+        <p class="sub">DryrunVR helps EHS managers convert lockout/tagout, confined-space, and forklift procedures into Quest-ready drills with source-cited AI extraction and mandatory human approval.</p>
+        <div class="cta-row"><a class="button" href="#workflow">See workflow</a><a class="button ghost" href="research/notes.md">Research notes</a></div>
+      </div>
+      <div class="mock headset">
+        <div class="screen-title">Quest Drill: LOTO Press Line 4</div>
+        <div class="vr-scene">
+          <div class="machine"></div><div class="panel"></div><div class="worker"></div><div class="danger">⚠ Verify zero energy</div>
+        </div>
+        <div class="status"><span>Step 4/9</span><strong>Voltage test required</strong></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="kpis">
+      <div><span>Upload → headset</span><strong>14m 22s</strong><small>target &lt; 15m</small></div>
+      <div><span>Recall lift target</span><strong>+20%</strong><small>vs slideshow baseline</small></div>
+      <div><span>Page signal</span><strong>8/10</strong><small>Opportunity + Problem</small></div>
+      <div><span>Core price</span><strong>$499</strong><small>/location/month</small></div>
+    </section>
+
+    <section id="workflow" class="panel-grid">
+      <div class="panel wide">
+        <h2>Key workflow</h2>
+        <ol class="timeline">
+          <li><b>Upload SOP</b><span>Safety manager uploads a lockout/tagout procedure.</span></li>
+          <li><b>AI extracts drill</b><span>Steps, hazards, PPE, decisions, and quiz questions are source-linked.</span></li>
+          <li><b>Review gate</b><span>Manager approves or corrects every step before workers see it.</span></li>
+          <li><b>Publish to Quest</b><span>Unity template renders the approved manifest in a familiar floor layout.</span></li>
+          <li><b>Measure transfer</b><span>Dashboard tracks completion, failures, quiz scores, and 30-day recall.</span></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h2>Offer ladder</h2>
+        <div class="price"><span>Free</span><b>VR Drill Demo Experience</b><p>See one SOP become a reviewed drill outline.</p></div>
+        <div class="price"><span>$99/mo</span><b>Intro Creator</b><p>Limited SOP conversions for one scenario.</p></div>
+        <div class="price featured"><span>$499/mo</span><b>Pro Builder</b><p>Unlimited conversions, analytics, and headset publishing per location.</p></div>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <div class="dash-head"><h2>Sample EHS dashboard</h2><p>Fake-but-realistic pilot data for a 220-person plastics manufacturer.</p></div>
+      <div class="dash-grid">
+        <div class="card"><span>Workers assigned</span><b>84</b><em>LOTO refresher cohort</em></div>
+        <div class="card"><span>Completion</span><b>78%</b><em>+31 pts vs LMS module</em></div>
+        <div class="card"><span>Avg quiz score</span><b>87%</b><em>30-day check scheduled</em></div>
+        <div class="card alert"><span>Top failed step</span><b>Zero-energy verification</b><em>19 retries across 12 workers</em></div>
+      </div>
+      <div class="chart" aria-label="bar chart"><div style="height:45%"></div><div style="height:68%"></div><div style="height:82%"></div><div style="height:78%"></div><div style="height:91%"></div></div>
+    </section>
+
+    <section class="panel-grid">
+      <div class="panel">
+        <h2>Narrow wedge</h2>
+        <p>Start with lockout/tagout for mid-market manufacturers under incident, audit, or insurer pressure. Expand only after the template library proves repeatable.</p>
+      </div>
+      <div class="panel">
+        <h2>Moat</h2>
+        <p>Versioned SOP-to-drill manifests, review telemetry, hazard-specific templates, recall benchmarks, and consultant/insurer distribution.</p>
+      </div>
+      <div class="panel">
+        <h2>Main risk</h2>
+        <p>The product must never train an incorrect procedure. Source citations, confidence thresholds, and human approval are non-negotiable.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built as a public GitHub Pages prototype. Not compliance advice.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
